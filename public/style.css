@@ -1,0 +1,13 @@
+body { font-family: Arial, sans-serif; padding: 40px; }
+input { width: 380px; padding: 6px; }
+button { padding: 6px 12px; margin-left: 6px; }
+.box {
+  margin-top: 20px;
+  padding: 10px;
+  background: #f6f8fa;
+  border: 1px solid #ccc;
+  font-family: monospace;
+  display: none;
+  white-space: pre-wrap;
+}
+
